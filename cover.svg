@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+  <defs>
+    <style>
+      .bg { fill: #fbfaf6; }
+      .ink { fill: #1a1a1a; }
+      .ink-soft { fill: #5a5550; }
+      .accent { fill: #6b1f1f; }
+      .rule { stroke: #d8d2c4; stroke-width: 1; }
+      .quote {
+        font-family: 'Source Serif 4', 'Source Serif Pro', Georgia, serif;
+        font-style: italic;
+        font-weight: 380;
+      }
+      .meta {
+        font-family: 'Source Serif 4', 'Source Serif Pro', Georgia, serif;
+        font-weight: 400;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      .url {
+        font-family: 'Source Serif 4', 'Source Serif Pro', Georgia, serif;
+        font-weight: 400;
+        letter-spacing: 0.04em;
+      }
+      .ornament {
+        font-family: Georgia, serif;
+        letter-spacing: 1em;
+      }
+    </style>
+  </defs>
+
+  <!-- sfondo avorio -->
+  <rect class="bg" width="1080" height="1350"/>
+
+  <!-- ornamento in alto: tre puntini -->
+  <text class="ornament ink-soft" x="540" y="220" text-anchor="middle" font-size="36" fill="#d8d2c4">· · ·</text>
+
+  <!-- citazione centrale, in più righe -->
+  <text class="quote ink" x="540" y="540" text-anchor="middle" font-size="56" fill="#1a1a1a">capirete perché</text>
+  <text class="quote ink" x="540" y="620" text-anchor="middle" font-size="56" fill="#1a1a1a">ripete ventuno volte</text>
+  <text class="quote ink" x="540" y="700" text-anchor="middle" font-size="56" fill="#1a1a1a">di essere</text>
+  <text class="quote accent" x="540" y="800" text-anchor="middle" font-size="84" fill="#6b1f1f" font-weight="500">fortunata.</text>
+
+  <!-- linea sottile -->
+  <line class="rule" x1="440" y1="960" x2="640" y2="960" stroke="#d8d2c4" stroke-width="1"/>
+
+  <!-- attribuzione: il racconto -->
+  <text class="meta ink-soft" x="540" y="1020" text-anchor="middle" font-size="20" fill="#5a5550">il racconto di</text>
+  <text class="quote ink" x="540" y="1075" text-anchor="middle" font-size="34" fill="#1a1a1a" font-style="normal" font-weight="500">Alessandra Notarbartolo</text>
+
+  <!-- URL in basso -->
+  <text class="url ink-soft" x="540" y="1240" text-anchor="middle" font-size="22" fill="#5a5550">salvofedele.github.io/io-ventuno</text>
+
+</svg>
